@@ -1,8 +1,3 @@
-
-/* =========================
-   Google Font & Variables
-========================= */
-
 :root {
     --bg: #0b1020;
     --panel: #111a2e;
@@ -50,11 +45,6 @@ h1, h2, h3 {
     font-family: "Space Grotesk", sans-serif;
     line-height: 1.2;
 }
-
-
-/* =========================
-   Navbar
-========================= */
 
 .navbar {
     position: sticky;
@@ -106,11 +96,6 @@ h1, h2, h3 {
     font-size: 14px;
     font-weight: 700;
 }
-
-
-/* =========================
-   Hero Section
-========================= */
 
 .hero {
     padding: 110px 0 85px;
@@ -208,11 +193,6 @@ h1, h2, h3 {
     margin-right: 7px;
 }
 
-
-/* =========================
-   Common Sections
-========================= */
-
 .section {
     padding: 85px 0;
 }
@@ -231,11 +211,6 @@ h1, h2, h3 {
 .section-heading p {
     color: var(--muted);
 }
-
-
-/* =========================
-   Overview
-========================= */
 
 .overview-grid {
     display: grid;
@@ -293,11 +268,6 @@ h1, h2, h3 {
     font-size: 14px;
 }
 
-
-/* =========================
-   Features
-========================= */
-
 .feature-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -338,11 +308,6 @@ h1, h2, h3 {
     color: var(--muted);
     font-size: 14px;
 }
-
-
-/* =========================
-   Workflow
-========================= */
 
 .workflow-grid {
     display: grid;
@@ -387,11 +352,6 @@ h1, h2, h3 {
     font-size: 13px;
     color: var(--muted);
 }
-
-
-/* =========================
-   Technology
-========================= */
 
 .tech-list {
     display: flex;
@@ -445,11 +405,6 @@ h1, h2, h3 {
     font-size: 13px;
 }
 
-
-/* =========================
-   Contact
-========================= */
-
 .contact-box {
     padding: 45px;
     border-radius: 20px;
@@ -466,11 +421,6 @@ h1, h2, h3 {
     color: var(--muted);
     margin-bottom: 24px;
 }
-
-
-/* =========================
-   Footer
-========================= */
 
 footer {
     padding: 28px 0;
@@ -489,11 +439,6 @@ footer {
 .footer-content a:hover {
     color: var(--blue);
 }
-
-
-/* =========================
-   Responsive Design
-========================= */
 
 @media (max-width: 900px) {
 
